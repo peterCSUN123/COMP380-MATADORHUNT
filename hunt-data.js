@@ -16,7 +16,7 @@
         {
             id: 'clue-3', title: 'The matadors luck',
             question: 'When its the start of the semester you use me for goodluck. Who am i?',
-            answers: ['Matador', 'Csun matador ', 'matador',] 
+            answers: ['Matador', 'Csun matador ', 'matador' ], 
             hints: ['Im around 9 feet tall', 'I stand still 24/7' 'I collect your roses as a sign of goodluck.']
         },
         {
