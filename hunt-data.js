@@ -14,10 +14,10 @@
             hints: ['I need to be watered','Im in a closed enviroment at certain times but also open to the public during the day']
         },
         {
-            id: 'clue-3', title: '',
-            question: 'I have a face and two hands, but no arms or legs. What am I?',
-            answers: ['clock', 'a clock', 'wall clock', 'a wall clock', 'watch', 'a watch'],
-            hints: ['You look at me when you are running late.', 'My hands move in circles.', 'I show hours and minutes.']
+            id: 'clue-3', title: 'The matadors luck',
+            question: 'When its the start of the semester you use me for goodluck. Who am i?',
+            answers: ['Matador', 'Csun matador ', 'matador'],
+            hints: ['Im around 9 feet tall', 'I stand still 24/7', 'I collect your roses as a sign of goodluck.']
         },
         {
             id: 'clue-4', title: 'The tree that taught me',
