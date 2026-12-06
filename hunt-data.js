@@ -93,6 +93,7 @@
             return { type: 'success', message: 'Correct! You earned ' + entry.points + ' points.' };
         }
         entry.wrongTries += 1;
+        // Lock this riddle for 24 hours after three wrong answers.
         if (entry.wrongTries >= 3) {
             entry.lockedUntil = now + DAY;
             return { type: 'error', message: 'Three wrong tries. This clue is locked for 24 hours. You can try another clue.' };

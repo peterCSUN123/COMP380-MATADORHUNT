@@ -249,6 +249,7 @@ input:focus-visible {
 }
 
 /* Stack the introduction and login before the form becomes cramped. */
+/* Tablet layout: stack the introduction above the login form. */
 @media (max-width: 900px) {
     .home-layout {
         grid-template-columns: minmax(0, 1fr);
@@ -272,6 +273,7 @@ input:focus-visible {
     }
 }
 
+/* Phone layout: adjust spacing, text, forms, and navigation. */
 @media (max-width: 600px) {
     .site-header {
         gap: 12px;
@@ -358,6 +360,7 @@ input:focus-visible {
     }
 }
 
+/* Extra-small phones: reduce the login card padding. */
 @media (max-width: 360px) {
     .login-card {
         padding: 20px;

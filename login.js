@@ -1,5 +1,3 @@
-// Replace your old login.js with this version.
-// It supports the original login-card form and a form with id="loginForm".
 const form = document.getElementById('loginForm') || document.querySelector('.login-card form');
 let message = document.getElementById('loginMessage');
 if (!message) {
