@@ -121,7 +121,12 @@
     function render() {
         const riddle = game.riddles.find(item => item.id === selectedId);
         const entry = user.huntProgress[selectedId];
-        const locked = entry.lockedUntil > Date.now();
+        const now = Date.now();
+        const locked = entry.lockedUntil > now;
+        // Remove the lockout notice as soon as its timer expires.
+        if (announcement?.expiresAt && announcement.expiresAt <= now) {
+            announcement = null;
+        }
         byId('playerName').textContent = user.username;
         byId('totalPoints').textContent = user.score;
         byId('solvedBadge').textContent = game.solvedCount(user) + ' of 6 solved';
@@ -165,7 +170,10 @@
             const result = game.act(account, selectedId, action, answer);
             localStorage.setItem('matadorUsers', JSON.stringify(users));
             user = account;
-            announcement = result;
+            announcement = {
+                ...result,
+                expiresAt: account.huntProgress[selectedId].lockedUntil
+            };
             if (action === 'answer') byId('answer').value = '';
             render();
         } catch (error) { fail(error); }
