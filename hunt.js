@@ -198,7 +198,12 @@
             url = URL.createObjectURL(file);
             link = document.createElement('a');
             link.href = url;
-            link.download = 'matador-hunt-results-' +  new Date().toISOString().replace('T', '_').replace('Z', '').replace(/[:.]/g, '-') + '.txt';
+            // Use local date and time with separators that Windows filenames allow.
+            const now = new Date();
+            const pad = value => String(value).padStart(2, '0');
+            const date = [now.getFullYear(), pad(now.getMonth() + 1), pad(now.getDate())].join('-');
+            const time = [now.getHours(), now.getMinutes(), now.getSeconds()].map(pad).join('-');
+            link.download = 'matador-hunt-results - ' + date + ' - ' + time + '.txt';
             document.body.append(link);
             link.click();
             message.textContent = 'Results download requested. Check your browser’s downloads.';
