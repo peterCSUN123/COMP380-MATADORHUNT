@@ -38,7 +38,7 @@
             hints: ['Im big', 'I stand out in the orange grove.', 'I zoom in and out.']
         }
     ];
-    const DAY = 24 * 60 * 60 * 1000;
+    const DAY = 24 * 60 * 60 * 1000; // 24 hours in milliseconds, 24 hours a day, 60 minutes per hours, 60 seconds per minute, and 1000 milliseconds per second.
 
     function normalize(answer) {
         return answer.trim().toLowerCase().replace(/[.!?]+$/g, '').replace(/\s+/g, ' ');
