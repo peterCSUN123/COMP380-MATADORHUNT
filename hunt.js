@@ -38,9 +38,11 @@
     }
 
     function lockText(entry) {
-        const minutes = Math.max(1, Math.ceil((entry.lockedUntil - Date.now()) / 60000));
+        const seconds = Math.max(0, Math.ceil((entry.lockedUntil - Date.now()) / 1000));
+        const minutes = Math.floor(seconds / 60);
         const hours = Math.floor(minutes / 60);
-        return 'Locked · ' + (hours ? hours + 'h ' : '') + (minutes % 60) + 'm left';
+        return 'Locked · ' + (hours ? hours + 'h ' : '')
+            + (minutes ? (minutes % 60) + 'm ' : '') + (seconds % 60) + 's left';
     }
 
     function status(entry) {
@@ -269,6 +271,6 @@
         render();
         byId('huntPage').hidden = false;
         // Update lock countdowns without clearing an answer being typed.
-        window.setInterval(refresh, 30000);
+        window.setInterval(refresh, 1000);
     } catch (error) { fail(error); }
 })();
