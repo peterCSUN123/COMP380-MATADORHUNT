@@ -4,41 +4,41 @@
         {
             id: 'clue-1', title: 'Tiny campus boss',
             question: 'You see me everywhere and sometimes I eat your food. What am I?',
-            answers: ['Squirrel', 'squirrel', 'Csun Squirrel'],
-            hints: ['Im brown.', 'Im skinny and fat.', 'I like nuts.']
+            answers: ['Squirrel', 'squirrel', 'CSUN Squirrel', 'CSUN squirrel'],
+            hints: ["I'm brown.", "I'm skinny and fat.", 'I like nuts.']
         },
         {
             id: 'clue-2', title: 'The green escape',
-            question: 'Im very green and I hold a lot of different variates of animals and plants. What am I?',
-            answers: ['Botcanical garden', 'botcanical garden', 'Garden', 'garden','Csun garden','csun garden' ],
-            hints: ['I need to be watered','Im in a closed enviroment at certain times but also open to the public during the day']
+            question: "I'm very green and I hold a lot of different varieties of animals and plants. What am I?",
+            answers: ['Botanical garden', 'botanical garden', 'Garden', 'garden', 'CSUN garden', 'CSUN Garden'],
+            hints: ['I need to be watered.', "I'm in a closed environment at certain times but also open to the public during the day."]
         },
         {
-             id: 'clue-3', title: 'The matadors luck',
-            question: 'When its the start of the semester you use me for goodluck. Who am i?',
-            answers: ['Matador', 'Csun matador ', 'matador'],
-            hints: ['Im around 9 feet tall', 'I stand still 24/7', 'I collect your roses as a sign of goodluck.']
+            id: 'clue-3', title: 'The Matador\'s Luck',
+            question: "When it's the start of the semester, you use me for good luck. Who am I?",
+            answers: ['Matador', 'CSUN matador', 'CSUN Matador', 'matador'],
+            hints: ["I'm around 9 feet tall.", 'I stand still 24/7.', 'I collect your roses as a sign of good luck.']
         },
         {
             id: 'clue-4', title: 'The tree that taught me',
-            question: 'Im named after a purple flowering tree what am I?',
+            question: "I'm named after a purple flowering tree. What am I?",
             answers: ['Jacaranda', 'Jacaranda building', 'jacaranda', 'jacaranda building'],
-            hints: ['I hold a lot of nerds.', ' You can see the library from the front of the building.']
+            hints: ['I hold a lot of nerds.', 'You can see the library from the front of the building.']
         },
         {
-            id: 'clue-5', title: 'The Campus Chime ',
-            question: 'You cant see me but you can hear me and you will know what time it is. What am I ?',
-            answers: ['Clock Tower', 'Csun Clock tower', 'Csun clock'],
-            hints: ['I am something you hear.', 'I make sound in specific times ', 'I ring specfic amount of times depending on what time it is.']
+            id: 'clue-5', title: 'The Campus Chime',
+            question: "You can't see me, but you can hear me, and you will know what time it is. What am I?",
+            answers: ['Clock Tower', 'clock tower', 'CSUN Clock Tower', 'CSUN clock tower', 'CSUN clock'],
+            hints: ['I am something you hear.', 'I make a sound at specific times.', 'I ring a specific number of times depending on what time it is.']
         },
         {
             id: 'clue-6', title: 'Sky watchers',
-            question: 'I hide in the orange grove and im really into astronomy. I also can see things from really far away. What am i?',
-            answers: ['Csun observatory','csun observatory', ' Csun Telescope' ],
-            hints: ['Im big', 'I stand out in the orange grove.', 'I zoom in and out.']
+            question: "I hide in the orange grove and I'm really into astronomy. I also can see things from really far away. What am I?",
+            answers: ['CSUN Observatory', 'CSUN observatory', 'csun observatory', 'CSUN Telescope', 'CSUN telescope', 'csun telescope'],
+            hints: ["I'm big.", 'I stand out in the orange grove.', 'I zoom in and out.']
         }
     ];
-    const DAY = 24 * 60 * 60 * 1000; // 24 hours in milliseconds, 24 hours a day, 60 minutes per hours, 60 seconds per minute, and 1000 milliseconds per second.
+    const DAY = 24 * 60 * 60 * 1000; // 24 hours in milliseconds, 24 hours a day, 60 minutes per hour, 60 seconds per minute, and 1000 milliseconds per second.
 
     function normalize(answer) {
         return answer.trim().toLowerCase().replace(/[.!?]+$/g, '').replace(/\s+/g, ' ');
