@@ -11,7 +11,7 @@
             id: 'clue-2', title: 'The green escape',
             question: "I'm very green and I hold a lot of different varieties of animals and plants. What am I?",
             answers: ['Botanical garden', 'botanical garden', 'Garden', 'garden', 'CSUN garden', 'CSUN Garden'],
-            hints: ['I need to be watered.', "I'm in a closed environment at certain times but also open to the public during the day."]
+            hints: ['I need to be watered.', "I'm in a closed environment at certain times but also open to the public during the day." , 'You can find me next to Chapperal Hall']
         },
         {
             id: 'clue-3', title: 'The Matador\'s Luck',
@@ -23,7 +23,7 @@
             id: 'clue-4', title: 'The tree that taught me',
             question: "I'm named after a purple flowering tree. What am I?",
             answers: ['Jacaranda', 'Jacaranda building', 'jacaranda', 'jacaranda building'],
-            hints: ['I hold a lot of nerds.', 'You can see the library from the front of the building.']
+            hints: ['I hold a lot of nerds.', 'You can see the library from the front of the building.', 'Im named after a purple flowering tree']
         },
         {
             id: 'clue-5', title: 'The Campus Chime',
