@@ -4,38 +4,38 @@
         {
             id: 'clue-1', title: 'Tiny campus boss',
             question: 'You see me everywhere and sometimes I eat your food. What am I?',
-            answers: ['Squirrel', 'squirrel', 'CSUN Squirrel', 'CSUN squirrel'],
-            hints: ["I'm brown.", "I'm skinny and fat.", 'I like nuts.']
+            answers: ['Squirrel', 'squirrel', 'CSUN Squirrel', 'CSUN squirrel','Squirrels' , 'squirrels'],
+            hints: ["I have a bushy tail.", "I love trees.", 'I like nuts.']
         },
         {
             id: 'clue-2', title: 'The green escape',
-            question: "I'm very green and I hold a lot of different varieties of animals and plants. What am I?",
-            answers: ['Botanical garden', 'botanical garden', 'Garden', 'garden', 'CSUN garden', 'CSUN Garden'],
-            hints: ['I need to be watered.', "I'm in a closed environment at certain times but also open to the public during the day." , 'You can find me next to Chapperal Hall']
+            question: "I'm very green and I hold many different varieties of animals and plants. What am I?",
+            answers: ['Botanical garden', 'botanical garden', 'Garden', 'garden', 'CSUN garden', 'CSUN Garden' , 'Botanic Garden' , 'botanic garden'],
+            hints: ['I need to be watered.', "I'm in a closed environment at certain times but also open to the public during the day." , 'You can find me next to Chaparral Hall']
         },
         {
             id: 'clue-3', title: 'The Matador\'s Luck',
-            question: "When it's the start of the semester, you use me for good luck. Who am I?",
-            answers: ['Matador', 'CSUN matador', 'CSUN Matador', 'matador'],
+            question: "At the start of the semester, you use me for good luck. Who am I?",
+            answers: ['Matador', 'CSUN matador', 'CSUN Matador', 'matador' , 'The matador', 'The Matador' ,'The Matador statue' , 'the matador statue' ,'Matador statue'  ],
             hints: ["I'm around 9 feet tall.", 'I stand still 24/7.', 'I collect your roses as a sign of good luck.']
         },
         {
             id: 'clue-4', title: 'The tree that taught me',
             question: "I'm named after a purple flowering tree. What am I?",
-            answers: ['Jacaranda', 'Jacaranda building', 'jacaranda', 'jacaranda building'],
+            answers: ['Jacaranda', 'Jacaranda building', 'jacaranda', 'jacaranda building' , 'Jacaranda Hall' , ' Jacaranda hall' , 'jacaranda hall'],
             hints: ['I hold a lot of nerds.', 'You can see the library from the front of the building.', 'Im named after a purple flowering tree']
         },
         {
             id: 'clue-5', title: 'The Campus Chime',
             question: "You can't see me, but you can hear me, and you will know what time it is. What am I?",
-            answers: ['Clock Tower', 'clock tower', 'CSUN Clock Tower', 'CSUN clock tower', 'CSUN clock'],
-            hints: ['I am something you hear.', 'I make a sound at specific times.', 'I ring a specific number of times depending on what time it is.']
+            answers: ['Clock Tower', 'clock tower', 'CSUN Clock Tower', 'CSUN clock tower', 'CSUN clock' , 'Sierra tower', 'Bell', 'Bells', 'Chime' , 'carillon bell',' Carillon bell' ],
+            hints: ['I am something you hear.', 'I make a sound at specific times.', 'I tell you the time based on the amount of times my bells ring.']
         },
         {
             id: 'clue-6', title: 'Sky watchers',
-            question: "I hide in the orange grove and I'm really into astronomy. I also can see things from really far away. What am I?",
-            answers: ['CSUN Observatory', 'CSUN observatory', 'csun observatory', 'CSUN Telescope', 'CSUN telescope', 'csun telescope'],
-            hints: ["I'm located in or near the campus orange grove.", "I'm a building used to study the night sky.", 'I use a large telescope to view distant objects in space.']
+            question: "I hide in the orange grove and I'm really into astronomy. I also help people observe the night sky. What am I?",
+            answers: ['CSUN Observatory', 'CSUN observatory', 'csun observatory', 'CSUN Telescope', 'CSUN telescope', 'csun telescope' , 'observatory' , 'Observatory' ],
+            hints: ["I'm located in the campus orange grove.", "I'm a building used to study the night sky.", 'I use a large telescope to view distant objects in space.']
         }
     ];
     const DAY = 24 * 60 * 60 * 1000; // 24 hours in milliseconds, 24 hours a day, 60 minutes per hour, 60 seconds per minute, and 1000 milliseconds per second.
