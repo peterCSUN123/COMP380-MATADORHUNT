@@ -35,7 +35,7 @@
             id: 'clue-6', title: 'Sky watchers',
             question: "I hide in the orange grove and I'm really into astronomy. I also can see things from really far away. What am I?",
             answers: ['CSUN Observatory', 'CSUN observatory', 'csun observatory', 'CSUN Telescope', 'CSUN telescope', 'csun telescope'],
-            hints: ["I'm big.", 'I stand out in the orange grove.', 'I zoom in and out.']
+            hints: ["I'm located in or near the campus orange grove.", "I'm a building used to study the night sky.", 'I use a large telescope to view distant objects in space.']
         }
     ];
     const DAY = 24 * 60 * 60 * 1000; // 24 hours in milliseconds, 24 hours a day, 60 minutes per hour, 60 seconds per minute, and 1000 milliseconds per second.
