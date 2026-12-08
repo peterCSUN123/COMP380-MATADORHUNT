@@ -22,13 +22,13 @@
         {
             id: 'clue-4', title: 'The tree that taught me',
             question: "I'm named after a purple flowering tree. What am I?",
-            answers: ['Jacaranda', 'Jacaranda building', 'jacaranda', 'jacaranda building' , 'Jacaranda Hall' , ' Jacaranda hall' , 'jacaranda hall'],
+            answers: ['Jacaranda', 'Jacaranda building', 'jacaranda', 'jacaranda building' , 'Jacaranda Hall' , 'Jacaranda hall' , 'jacaranda hall'],
             hints: ['I hold a lot of nerds.', 'You can see the library from the front of the building.', 'Im named after a purple flowering tree']
         },
         {
             id: 'clue-5', title: 'The Campus Chime',
             question: "You can't see me, but you can hear me, and you will know what time it is. What am I?",
-            answers: ['Clock Tower', 'clock tower', 'CSUN Clock Tower', 'CSUN clock tower', 'CSUN clock' , 'Sierra tower', 'Bell', 'Bells', 'Chime' , 'carillon bell',' Carillon bell' ],
+            answers: ['Clock Tower', 'clock tower', 'CSUN Clock Tower', 'CSUN clock tower', 'CSUN clock' , 'Sierra tower', 'Bell', 'Bells', 'Chime' , 'carillon bell','Carillon bell' ],
             hints: ['I am something you hear.', 'I make a sound at specific times.', 'I tell you the time based on the amount of times my bells ring.']
         },
         {
