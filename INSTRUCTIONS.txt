@@ -1,0 +1,4 @@
+1. Unzip the folder
+2. Right click the index/index.html file
+3. Click open with
+4. Choose your preferred browser.
